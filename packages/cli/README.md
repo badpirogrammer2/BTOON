@@ -134,7 +134,7 @@ cat million-records.toon | toon --decode > output.json
 
 **Memory efficiency:**
 - **Encode (JSON → TOON)**: Streams TOON lines to output without full string in memory
-- **Decode (TOON → JSON)**: Uses the same event-based streaming decoder as the `decodeStream` API in `@toon-format/toon`, streaming JSON tokens to output without full string in memory
+- **Decode (BTOON → JSON)**: Uses the same event-based streaming decoder as the `decodeStream` API in `@btoon-format/toon`, streaming JSON tokens to output without full string in memory
 - Peak memory usage scales with data depth, not total size
 - When `--expand-paths safe` is enabled, decode falls back to non-streaming mode internally to apply deep-merge expansion before writing JSON
 

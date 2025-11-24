@@ -9,10 +9,10 @@
   "homepage": "https://github.com/btoon-format/btoon/tree/main/packages/cli",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/toon-format/toon.git"
+    "url": "git+https://github.com/btoon-format/btoon.git"
   },
   "bugs": {
-    "url": "https://github.com/toon-format/toon/issues"
+    "url": "https://github.com/btoon-format/btoon/issues"
   },
   "sideEffects": false,
   "exports": {
