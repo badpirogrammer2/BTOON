@@ -57,12 +57,17 @@ export const mainCommand: CommandDef<{
   }
   expandPaths: {
     type: 'string'
-    description: string
-    default: string
+    description: 'Enable path expansion: off, safe (default: off)'
+    default: 'off'
+  }
+  binary: {
+    type: 'boolean'
+    description: 'Use binary BTOON format instead of text TOON'
+    default: false
   }
   stats: {
     type: 'boolean'
-    description: string
+    description: 'Show token statistics'
     default: false
   }
 }> = defineCommand({
@@ -168,28 +173,46 @@ export const mainCommand: CommandDef<{
       throw new Error(`Invalid expandPaths value "${expandPaths}". Valid values are: off, safe`)
     }
 
+    // Determine mode - support binary format
+    let isBinary = args.binary || (input && input.endsWith('.btoon'))
+    if (!isBinary && outputPath && outputPath.endsWith('.btoon')) {
+      isBinary = true
+    }
+
     const mode = detectMode(inputSource, args.encode, args.decode)
 
     try {
       if (mode === 'encode') {
-        await encodeToToon({
-          input: inputSource,
-          output: outputPath,
-          delimiter: delimiter as Delimiter,
-          indent,
-          keyFolding: keyFolding as NonNullable<EncodeOptions['keyFolding']>,
-          flattenDepth,
-          printStats: args.stats === true,
-        })
+        if (isBinary) {
+          // TODO: Implement binary encoding in CLI
+          consola.error('Binary encoding not yet implemented in CLI')
+          process.exit(1)
+        } else {
+          await encodeToToon({
+            input: inputSource,
+            output: outputPath,
+            delimiter: delimiter as Delimiter,
+            indent,
+            keyFolding: keyFolding as NonNullable<EncodeOptions['keyFolding']>,
+            flattenDepth,
+            printStats: args.stats === true,
+          })
+        }
       }
       else {
-        await decodeToJson({
-          input: inputSource,
-          output: outputPath,
-          indent,
-          strict: args.strict !== false,
-          expandPaths: expandPaths as NonNullable<DecodeOptions['expandPaths']>,
-        })
+        if (isBinary) {
+          // TODO: Implement binary decoding in CLI
+          consola.error('Binary decoding not yet implemented in CLI')
+          process.exit(1)
+        } else {
+          await decodeToJson({
+            input: inputSource,
+            output: outputPath,
+            indent,
+            strict: args.strict !== false,
+            expandPaths: expandPaths as NonNullable<DecodeOptions['expandPaths']>,
+          })
+        }
       }
     }
     catch (error) {
