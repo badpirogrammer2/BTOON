@@ -2,7 +2,7 @@
 
 Command-line tool for converting JSON to TOON and back, with token analysis and streaming support.
 
-[TOON (Token-Oriented Object Notation)](https://toonformat.dev) is a compact, human-readable encoding of the JSON data model that minimizes tokens for LLM input. The CLI lets you test conversions, analyze token savings, and integrate TOON into shell pipelines with stdin/stdout support—no code required.
+[BTOON (Binary Token-Oriented Object Notation)](https://github.com/btoon-format/btoon) is a high-performance binary serialization format that efficiently encodes JSON-compatible data structures. The CLI provides conversion utilities for JSON ↔ BTOON with binary format support—no code required.
 
 ## Installation
 
@@ -220,9 +220,9 @@ toon data.json --key-folding safe --delimiter "\t" --stats -o output.toon
 
 ## Related
 
-- [@toon-format/toon](https://www.npmjs.com/package/@toon-format/toon) - JavaScript/TypeScript library
-- [Full specification](https://github.com/toon-format/spec) - Complete format documentation
-- [Website](https://toonformat.dev) - Interactive examples and guides
+- [@btoon-format/toon](https://github.com/btoon-format/btoon) - Core BTOON implementation and language bindings
+- [Migration Guide](./docs/MIGRATION-GUIDE.md) - Complete guide for migrating from JSON, MessagePack, CBOR, and other formats
+- [Binary Format Specification](./SPEC.md) - Technical details of the BTOON binary format
 
 ## License
 

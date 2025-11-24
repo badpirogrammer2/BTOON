@@ -6,7 +6,7 @@
   "description": "CLI for JSON ↔ TOON conversion using @toon-format/toon",
   "author": "Developer99",
   "license": "MIT",
-  "homepage": "https://toonformat.dev",
+  "homepage": "https://github.com/btoon-format/btoon/tree/main/packages/cli",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/toon-format/toon.git"

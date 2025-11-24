@@ -2,7 +2,8 @@ export { description, version } from '../../packages/toon/package.json'
 
 /* VitePress head */
 export const name = 'TOON'
-export const ogUrl = 'https://toonformat.dev/'
+// BTOON documentation - Open Graph metadata
+export const ogUrl = 'https://btoon-format.github.io/btoon/'
 export const ogImage = `${ogUrl}og.png`
 export const twitterImage = `${ogUrl}twitter.png`
 
