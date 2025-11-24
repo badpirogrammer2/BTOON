@@ -1,9 +1,9 @@
 {
-  "name": "@toon-format/toon",
+  "name": "@btoon-format/toon",
   "type": "module",
   "version": "1.3.0",
   "packageManager": "pnpm@10.21.0",
-  "description": "Token-Oriented Object Notation (TOON) – Compact, human-readable, schema-aware encoding of JSON for LLM prompts",
+  "description": "Binary Token-Oriented Object Notation (BTOON) – Compact binary encoding of JSON for language-independent data interchange",
   "author": "Johann Schopplich <hello@johannschopplich.com>",
   "license": "MIT",
   "homepage": "https://toonformat.dev",

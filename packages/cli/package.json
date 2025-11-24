@@ -1,5 +1,5 @@
 {
-  "name": "@toon-format/cli",
+  "name": "@btoon-format/cli",
   "type": "module",
   "version": "1.3.0",
   "packageManager": "pnpm@10.21.0",

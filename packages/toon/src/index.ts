@@ -5,6 +5,8 @@ import { buildValueFromEvents } from './decode/event-builder'
 import { expandPathsSafe } from './decode/expand'
 import { encodeJsonValue } from './encode/encoders'
 import { normalizeValue } from './encode/normalize'
+import { encodeBinaryValue } from './binary/encoder'
+import { decodeBinaryBuffer } from './binary/decoder'
 
 export { DEFAULT_DELIMITER, DELIMITERS } from './constants'
 export type {
@@ -219,4 +221,37 @@ function resolveDecodeOptions(options?: DecodeOptions): ResolvedDecodeOptions {
     strict: options?.strict ?? true,
     expandPaths: options?.expandPaths ?? 'off',
   }
+}
+
+/**
+ * Encodes a JavaScript value into BTOON format binary buffer.
+ *
+ * @param input - Any JavaScript value (objects, arrays, primitives)
+ * @returns BTOON formatted binary buffer
+ *
+ * @example
+ * ```ts
+ * encodeBinary({ name: 'Alice', age: 30 })
+ * // Uint8Array of binary data
+ * ```
+ */
+export function encodeBinary(input: unknown): Uint8Array {
+  const encoded = encodeBinaryValue(input)
+  return new Uint8Array(encoded)
+}
+
+/**
+ * Decodes a BTOON format binary buffer into a JavaScript value.
+ *
+ * @param buffer - BTOON formatted binary buffer
+ * @returns Parsed JavaScript value (object, array, or primitive)
+ *
+ * @example
+ * ```ts
+ * decodeBinary(binaryBuffer)
+ * // { name: 'Alice', age: 30 }
+ * ```
+ */
+export function decodeBinary(buffer: Uint8Array): JsonValue {
+  return decodeBinaryBuffer(buffer)
 }
