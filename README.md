@@ -79,6 +79,7 @@ BTOON solves the fundamental problem of data serialization in multi-language sys
 - **[Migration Guide](./docs/MIGRATION-GUIDE.md)** - Complete guide for migrating from JSON, MessagePack, CBOR, Protocol Buffers, and other formats
 - **[Binary Format Specification](./SPEC.md)** - Technical details of the BTOON binary format
 - **[TypeScript API Reference](./packages/toon/README.md)** - Complete API documentation
+- **[VS Code Extension](https://github.com/btoon-format/vscode-btoon)** - Full-featured Visual Studio Code support for BTOON files
 
 ## Credits
 
