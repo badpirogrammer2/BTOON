@@ -1,6 +1,6 @@
-![TOON logo with step‑by‑step guide](./.github/og.png)
+![BTOON logo with step‑by‑step guide](./.github/og.png)
 
-# Token-Oriented Object Notation (TOON)
+# Binary Token-Oriented Object Notation (BTOON)
 
 [![CI](https://github.com/toon-format/toon/actions/workflows/ci.yml/badge.svg)](https://github.com/toon-format/toon/actions)
 [![npm version](https://img.shields.io/npm/v/@toon-format/toon.svg)](https://www.npmjs.com/package/@toon-format/toon)

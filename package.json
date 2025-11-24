@@ -1,5 +1,5 @@
 {
-  "name": "@toon-format/monorepo",
+  "name": "@btoon-format/monorepo",
   "type": "module",
   "version": "1.3.0",
   "private": true,
