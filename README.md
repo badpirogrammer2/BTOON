@@ -917,4 +917,4 @@ Comprehensive guides, references, and resources to help you get the most out of 
 
 ## License
 
-[MIT](./LICENSE) License © 2025-PRESENT [Johann Schopplich](https://github.com/johannschopplich)
+[MIT](./LICENSE) License © 2025-PRESENT [Developer99](https://github.com/developer99)

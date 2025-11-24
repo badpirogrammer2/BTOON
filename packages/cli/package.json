@@ -4,7 +4,7 @@
   "version": "1.3.0",
   "packageManager": "pnpm@10.21.0",
   "description": "CLI for JSON ↔ TOON conversion using @toon-format/toon",
-  "author": "Johann Schopplich <hello@johannschopplich.com>",
+  "author": "Developer99",
   "license": "MIT",
   "homepage": "https://toonformat.dev",
   "repository": {
